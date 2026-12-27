@@ -33,7 +33,7 @@ The page loads jQuery from a CDN, so an internet connection is needed for that l
 No build step or backend is required.
 
 1. Clone or download this repository.
-2. Open `password-generator-nes-private.html` in a modern browser.
+2. Open `password-generator.html` in a modern browser.
 3. Configure the password options and generate a password.
 
 For a local web server, you can also run:
@@ -42,7 +42,7 @@ For a local web server, you can also run:
 python3 -m http.server 8000
 ```
 
-Then open <http://localhost:8000/password-generator-nes-private.html>.
+Then open <http://localhost:8000/password-generator.html>.
 
 ## Browser requirements
 
@@ -64,9 +64,25 @@ The generated password itself is not included in this saved configuration.
 
 ```text
 .
-├── password-generator-nes-private.html
+├── icons/
+│   ├── android-chrome-192x192.png
+│   ├── android-chrome-512x512.png
+│   ├── android-chrome-maskable-512x512.png
+│   ├── apple-touch-icon.png
+│   ├── favicon.ico
+│   ├── icon-128.png
+│   ├── icon-16.png
+│   ├── icon-180.png
+│   ├── icon-192.png
+│   ├── icon-256.png
+│   ├── icon-32.png
+│   ├── icon-48.png
+│   ├── icon-512.png
+│   ├── icon-64.png
+│   └── icon-96.png
+├── password-generator.html
 ├── README.md
-└── .gitignore
+└── site.webmanifest
 ```
 
 ## License

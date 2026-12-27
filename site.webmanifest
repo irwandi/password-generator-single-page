@@ -1,6 +1,6 @@
 {
-  "name": "Key App",
-  "short_name": "Key",
+  "name": "NES Password Generator",
+  "short_name": "PassGen",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#000000",
