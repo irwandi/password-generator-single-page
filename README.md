@@ -2,9 +2,9 @@
 
 A retro NES-inspired password generator that runs in your browser. It combines a pixel-art game aesthetic with cryptographically secure password generation and configurable password rules.
 
-### Demo
-> https://irwandi.github.io/password-generator-single-page/
-> https://midnite.dev/password-generator.html
+## Demo
+- https://irwandi.github.io/password-generator-single-page/
+- https://midnite.dev/password-generator.html
 
 ## Features
 
