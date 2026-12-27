@@ -4,7 +4,7 @@ A retro NES-inspired password generator that runs in your browser. It combines a
 
 ## Demo
 - https://irwandi.github.io/password-generator-single-page/
-- https://midnite.dev/password-generator.html
+- https://midnite.dev/index.html
 
 ## Features
 
@@ -37,7 +37,7 @@ The page loads jQuery from a CDN, so an internet connection is needed for that l
 No build step or backend is required.
 
 1. Clone or download this repository.
-2. Open `password-generator.html` in a modern browser.
+2. Open `index.html` in a modern browser.
 3. Configure the password options and generate a password.
 
 For a local web server, you can also run:
@@ -46,7 +46,7 @@ For a local web server, you can also run:
 python3 -m http.server 8000
 ```
 
-Then open <http://localhost:8000/password-generator.html>.
+Then open <http://localhost:8000/index.html>.
 
 ## Browser requirements
 
@@ -84,11 +84,15 @@ The generated password itself is not included in this saved configuration.
 │   ├── icon-512.png
 │   ├── icon-64.png
 │   └── icon-96.png
-├── password-generator.html
+├── index.html
 ├── README.md
 └── site.webmanifest
 ```
 
 ## License
 
-No license is specified yet. Add a `LICENSE` file before publishing if you want to grant others explicit permission to use, modify, and distribute this project.
+Free To Copy, Free Use.
+
+
+## Buy Me Beer
+BTC : 15699Wo49ULzS7HGgZPrKmVxjSPGpptUJZ
